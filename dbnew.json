@@ -1,24 +1,35 @@
 {
-    "user" : [
-        {
-            "id" :"1",
-            "name" : "Anand",
-            "email" : "Anad@gmail.com"
-        },
-         {
-            "id" :"2",
-            "name" : "Anuja",
-            "email" : "Anuja@gmail.com"
-        },
-         {
-            "id" :"3",
-            "name" : "Akash",
-            "email" : "Akash@gmail.com"
-        },
-         {
-            "id" :"4",
-            "name" : "Aniket",
-            "email" : "Aniket@gmail.com"
-        }
-    ]
+  "user": [
+    {
+      "id": "2",
+      "name": "Anuja",
+      "email": "Anuja@gmail.com"
+    },
+    {
+      "id": "3",
+      "name": "Akash",
+      "email": "Akash@gmail.com"
+    },
+    {
+      "id": "4",
+      "name": "Aniket",
+      "email": "Aniket@gmail.com"
+    },
+    {
+      "name": "Samrudhi",
+      "email": "samruh#gmail.com",
+      "id": "jFbMNU_ZfHY"
+    },
+    {
+      "name": "Vamini",
+      "email": "vamini34@gmail.com",
+      "id": "Fa9x1Akq4oo"
+    },
+    {
+      "name": "Vrunda",
+      "email": "vrunda4566@gmail.com",
+      "id": "UBH6YxorgZk"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
