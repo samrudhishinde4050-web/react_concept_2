@@ -12,7 +12,7 @@ const SessionDemo = () => {
             setName(savedName);
          }
     },[])
-
+    // use removeItem
     const saveName =() =>{
         if(!name)
             return alert("Enter valid student name");
