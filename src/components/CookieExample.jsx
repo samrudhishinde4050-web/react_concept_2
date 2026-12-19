@@ -3,6 +3,15 @@ import { useState } from 'react'
 
 const CookieExample = () => {
     const[name, setName] = useState("");
+
+    const cookieSave=() =>{
+        Cookies.set("username",name);
+    alert("cookies saved!....");
+    };
+
+    const cookieGet=() =>{
+        
+    }
   return (
     <div>
         <div className="container">
