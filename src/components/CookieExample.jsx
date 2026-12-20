@@ -10,7 +10,8 @@ const CookieExample = () => {
     };
 
     const cookieGet=() =>{
-        
+        const data =Coolies.get("username");
+        alert(data || "No Cookies found");
     }
   return (
     <div>
