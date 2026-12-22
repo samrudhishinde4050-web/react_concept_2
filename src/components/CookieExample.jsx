@@ -13,7 +13,7 @@ const CookieExample = () => {
         const data =Coolies.get("username");
         alert(data || "No Cookies found");
     };
-     const deleteCookie = () => {
+     const cookieDelete = () => {
         Cookies.remove("username");
         alert("Cookie Deleted!");
     };
