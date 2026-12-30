@@ -55,6 +55,8 @@ const UseMemoExample = () => {
                         >
                             Increase Counter
                         </button>
+                        <hr />
+                        
 
                     </div>
                 </div>
@@ -62,5 +64,5 @@ const UseMemoExample = () => {
         </div>
     );
 };
-
+//.
 export default UseMemoExample;
